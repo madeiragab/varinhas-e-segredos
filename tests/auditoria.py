@@ -182,6 +182,7 @@ FRASES = {
     "reação por poder vale como truque da casa": "Quem já tem a reação por um poder",
     "Preso com a varinha livre ainda reage": "Preso, mas com a varinha livre",
     "poção jogada conforme como age": "Como a poção age",
+    "excedente acima de d12 soma no total": "soma +2 ao total do teste",
     "teto de 8 dados conta tudo junto": "o teto conta tudo junto",
     "ambiente: tabela de queda por massa e altura": "O que cai em cima: massa e altura",
     "variante: nível custa 5 + nível atual": "5 + o nível atual",

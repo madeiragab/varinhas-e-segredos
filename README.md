@@ -267,6 +267,7 @@ O que entrou na 1.1:
 - **Criar do zero:** criaturas (tamanho, ataque, poder e traço sob medida, ecologia, partes) e objetos (forma, função por categoria, ativação, defeitos, maldição, Preço).
 - **Reação com feitiço:** qualquer feitiço como defesa, com –1 passo e Ímpeto até virar truque da casa.
 - **Bruxos sob medida:** feitiço assinatura com marca e truque, táticas, uso do lugar, recursos e variações.
+- **Excedente de Aprimoramento:** passo de bônus que passaria de d12 soma +2 ao total do teste.
 
 ---
 
